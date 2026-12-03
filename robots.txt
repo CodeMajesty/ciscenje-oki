@@ -1,0 +1,7 @@
+# Search engines read robots.txt only from the root of a domain.
+# This file is served under /ciscenje-oki/, so effective rules must also exist
+# at https://codemajesty.com/robots.txt (the root site).
+User-agent: *
+Allow: /
+
+Sitemap: https://codemajesty.com/ciscenje-oki/sitemap.xml
