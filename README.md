@@ -1,4 +1,4 @@
-# Čišćenje Oki - Web App
+# Ciscenje - Oki
 
 - Small Web presentation project; mobile-first.
 - Uses HTML, CSS & vanilla JavaScript; no framework included.
